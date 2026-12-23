@@ -1,6 +1,6 @@
 # 678rahma54321
 My professional profile for translation and transcription services.
-👩‍💻 Rahma Ahmed 
+👩‍💻Rahma Ahmed 
 Translator & Transcriptionist 
 Welcome to my GitHub profile! 
 I am a detail-oriented translator and transcriptionist passionate about delivering accurate, clear, and well-organized work. 
